@@ -15,6 +15,14 @@ select distinct ?s ?p ?o WHERE {
         ?resource_iri ?p ?o
         FILTER(?p != dcterms:dateAvailable)
       }
+      UNION
+      { # add datePublished of program for scene
+        OPTIONAL {
+          ?resource_iri sdo:isPartOf/sdo:datePublished ?o ;
+                                  a sdo:Clip
+        BIND(sdo:datePublished as ?p)
+        }
+      }
       UNION 
       { # labels for related resources
         ?resource_iri ?p1 ?s . FILTER(isiri(?s)) ?s ?p ?o . 
