@@ -5,7 +5,7 @@ on:
 
 jobs:
   check-project:
-    uses: beeldengeluid/gha-workflows/.github/workflows/check-poetry-project.yml@3a0e0f197dd27fd7e7e5a553afc55e1ccb833200 # v2026.10.15
+    uses: beeldengeluid/gha-workflows/.github/workflows/check-poetry-project.yml@86ddd7df738a430b1ae1141aa3da2d0e4f3e1ef0 # v2026.12.03
     with:
       poetry-version: 2.1.4
     permissions:
